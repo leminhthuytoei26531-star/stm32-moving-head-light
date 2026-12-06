@@ -1,0 +1,11 @@
+# Keil build output and local UI settings
+/code/Project/Objects/*
+!/code/Project/Objects/STM32F103C8T6_OLED_DS18B20_BEEP.hex
+/code/Project/Listings/
+*.uvoptx
+*.uvguix.*
+
+# Proteus and NX local data
+*.pdsprj.*.workspace
+**/Project Backups/
+*.prt.*
